@@ -1,4 +1,4 @@
-# Text and Number tools
+# Text_Number_tools
 ## Project description
 A Python project that performs text operations and checks whether a number is prime.
 ## Features
